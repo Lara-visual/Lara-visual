@@ -16,9 +16,10 @@
       <a href="https://lara-visual.github.io/Flow-Yoga/">
         <img src="assets/flow-yoga.webp" alt="Flow Yoga — первый экран сайта студии йоги" width="420">
       </a>
-      <p><strong>Flow Yoga</strong> · Сайт студии йоги</p>
-      <p>Презентация направлений, преподавателей и два канала записи — Telegram и VK.</p>
-      <p><a href="https://lara-visual.github.io/Flow-Yoga/"><strong>Открыть сайт</strong></a> · <a href="https://github.com/Lara-visual/Flow-Yoga">Код на GitHub</a></p>
+      <p><strong>Flow Yoga</strong> · Сайт и чат-боты студии йоги</p>
+      <p>Сайт студии и виртуальный администратор «Полина» в Telegram и VK: выбор занятия, преподавателя и времени, демозапись и ответы на вопросы.</p>
+      <p><a href="https://lara-visual.github.io/Flow-Yoga/"><strong>Открыть сайт</strong></a> · <a href="https://github.com/Lara-visual/Flow-Yoga">Код сайта</a></p>
+      <p><a href="https://github.com/Lara-visual/flow-yoga-bots">Чат-боты — код и скриншоты</a> (локальное демо)</p>
     </td>
     <td width="50%" valign="top">
       <a href="https://dds-lite-finance-tracker.onrender.com/">
