@@ -47,8 +47,8 @@
 | :--- | :--- | :--- |
 | **Цветочная история** | Калькулятор стоимости букета с выбором цветов, зелени и упаковки, учётом скидок и загрузкой актуального прайса. | [Демо](https://lara-visual.github.io/flower-calculator/) · [Код](https://github.com/Lara-visual/flower-calculator) |
 | **Фокус** | Планировщик задач и настроения с канбан-доской, статистикой и интерактивным помощником. | [Демо](https://focus-planner-kkk6.onrender.com/) · [Код](https://github.com/Lara-visual/02-planner) |
-| **Привычка** | Трекер привычек с гибким расписанием, сериями выполнения, тепловой картой и визуальной аналитикой. | [Демо](https://habits-tracker-odtt.onrender.com/) · [Код](https://github.com/Lara-visual/habits-tracker) |
-
+| **Привычка** | Трекер привычек с гибким расписанием, сериями выполнения, тепловой картой и визуальной аналитикой. | [Демо](https://habits-tracker-odtt.onrender.com/) · [Код](https://github.com/Lara-visual/habits-tracker) 
+| **Fashion-гайд** | Интерактивный гайд стилиста с нейрофотосессией, тремя образами и чек-листом гардероба. | [Демо](https://lara-visual.github.io/fashion-guide/) · [Код](https://github.com/Lara-visual/fashion-guide) |
 > Приложения на Render могут запускаться с небольшой задержкой при первом открытии. Информацию о демо-доступе и функциях можно найти в README соответствующего репозитория.
 
 ## Направления работы
